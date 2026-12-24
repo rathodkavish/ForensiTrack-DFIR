@@ -1,0 +1,6 @@
+2026-12-19T06:12:04Z INFO  auth-service host=LAB-WS-04 user=j.doe event=LOGIN_SUCCESS src_ip=10.10.24.15
+2026-12-19T06:15:33Z WARN  auth-service host=LAB-WS-04 user=admin event=LOGIN_FAILURE src_ip=198.51.100.42
+2026-12-19T06:15:39Z WARN  auth-service host=LAB-WS-04 user=admin event=LOGIN_FAILURE src_ip=198.51.100.42
+2026-12-19T06:15:46Z WARN  auth-service host=LAB-WS-04 user=admin event=LOGIN_FAILURE src_ip=198.51.100.42
+2026-12-19T06:18:11Z ALERT auth-service host=LAB-WS-04 user=svc_backup event=PRIVILEGE_ESCALATION note="SIMULATED EDUCATIONAL SAMPLE LOG"
+2026-12-19T06:21:00Z INFO  auth-service host=LAB-WS-04 user=j.doe event=LOGOUT src_ip=10.10.24.15

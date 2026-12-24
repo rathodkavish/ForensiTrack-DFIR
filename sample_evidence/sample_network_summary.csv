@@ -1,0 +1,4 @@
+timestamp_utc,src_ip,dst_ip,dst_port,protocol,bytes_sent,note
+2026-12-19T06:12:00Z,10.10.24.15,203.0.113.10,443,TCP,1420,Normal HTTPS session (simulated)
+2026-12-19T06:15:32Z,198.51.100.42,10.10.24.15,3389,TCP,580,Inbound probe attempt (simulated)
+2026-12-19T06:18:20Z,10.10.24.15,198.51.100.77,8443,TCP,98304,Suspicious outbound transfer (simulated)

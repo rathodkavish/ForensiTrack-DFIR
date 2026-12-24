@@ -1,0 +1,25 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.venv/
+venv/
+
+# ForensiTrack runtime artifacts
+data/*.db
+data/*.db-wal
+data/*.db-shm
+evidence_storage/*
+working_copies/*
+reports/*.pdf
+
+# Preserve folder placeholders
+!evidence_storage/.gitkeep
+!working_copies/.gitkeep
+!reports/.gitkeep
+
+# OS / IDE
+.DS_Store
+Thumbs.db
+.vscode/
